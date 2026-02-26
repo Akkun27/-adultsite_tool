@@ -1,0 +1,6 @@
+
+# Large ML artifacts
+**/checkpoint-*/
+**/*.safetensors
+**/*.ckpt
+**/*.pt
